@@ -14,7 +14,7 @@ All evaluation numbers across `mvm` and its published checkpoints come from **es
 
 ---
 
-## 1. Published Hugging Face Checkpoint Families
+## 1. Published Hugging Face Checkpoint Families ([`mvm v0.8 Demo Checkpoints` Collection](https://huggingface.co/collections/ninachaubal/mvm-v08-demo-checkpoints-6b27363efa481a4771190fd1))
 
 | Repository | Lineage / Base | Rungs / Revisions | What It Tests |
 | --- | --- | --- | --- |

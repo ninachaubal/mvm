@@ -89,7 +89,7 @@ See **[RECIPES.md](RECIPES.md)** for full CLI & Python recipes (`8K` Markdown sp
 
 ## Published Checkpoints & Benchmarks
 
-Full benchmark charts, per-revision public evaluation tables (`MC Avg`, `BBH`, `GSM8K`, `MBPP`, `HumanEval`, `BFCL v3`, `google/IFEval`, and zero-overlap `EuroSAT`/`Banking77`/`ESC-50`), `--pure-flow` ablations, and the `~2×–3×` zero-data scaling analysis live in **[BENCHMARKS.md](BENCHMARKS.md)** (historical tables in **[CHANGELOG.md](CHANGELOG.md)**, raw reports in [`benchmarks/`](benchmarks/), and lab logs in **[JOURNAL.md](JOURNAL.md)**):
+All `v0.8` demo checkpoints are grouped in the **[`mvm v0.8 Demo Checkpoints` Hugging Face Collection](https://huggingface.co/collections/ninachaubal/mvm-v08-demo-checkpoints-6b27363efa481a4771190fd1)**. Full benchmark charts, per-revision public evaluation tables (`MC Avg`, `BBH`, `GSM8K`, `MBPP`, `HumanEval`, `BFCL v3`, `google/IFEval`, and zero-overlap `EuroSAT`/`Banking77`/`ESC-50`), `--pure-flow` ablations, and the `~2×–3×` zero-data scaling analysis live in **[BENCHMARKS.md](BENCHMARKS.md)** (historical tables in **[CHANGELOG.md](CHANGELOG.md)**, raw reports in [`benchmarks/`](benchmarks/), and lab logs in **[JOURNAL.md](JOURNAL.md)**):
 
 | Checkpoints on Hugging Face | Lineage & Topologies | Headline Public Benchmark Highlights |
 | --- | --- | --- |
